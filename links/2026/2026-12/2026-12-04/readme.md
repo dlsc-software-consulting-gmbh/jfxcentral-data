@@ -12,6 +12,8 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 * [**incredible-ishu** showed on Reddit](https://www.reddit.com/r/JavaFX/comments/1y7l5ur/javafx_desktop_ui_for_a_fromscratch_bittorrent/) the JavaFX desktop UI of PeerNexus, a BitTorrent client written from scratch in Java 21. The GUI has a live speed graph, a piece map, a peer list, a file browser, a log viewer and a system tray icon, and the same process can also run headless with a REST API and WebSocket stats stream, or from a CLI or terminal UI. The author asks how others drive frequently updating charts and grids from a background session without refreshing too often. [Source on GitHub](https://github.com/Utkarsh-patel26/PeerNexus).
 
+* **Adrian De Leon** published [I built a keyboard-driven code editor in JavaFX, and AI has been key to building it](https://www.adeleon.dev/blog/editora/), about Editora, an open-source programmer's editor on JDK 25, JavaFX 27 and RichTextFX. Every action is a command reachable from a palette or one of five keymaps, with language servers, step debugging over DAP, Git tooling and a Project Map that shows code as columns and cards. The second half covers how it is built with Claude Code and the checks that keep the code in shape. [Source on GitHub](https://github.com/adriandeleon/Editora).
+
 ## Games
 
 * 
