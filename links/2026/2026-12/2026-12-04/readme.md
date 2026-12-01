@@ -18,7 +18,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Components, Libraries, Tools
 
-*
+* The open-source library [autumo UI FX](https://www.jfx-central.com/libraries/autumouifx), created by **Michael Gasche**, is now free. It's a rapid JavaFX development framework that provides the application shell — lifecycle, installer, i18n (PO gettext), user settings and recent files — so that an application is mostly the code that is actually specific to it. You can [find it on GitHub](https://github.com/autumoswitzerland/autumo-ui-fx).
 
 ## Podcasts, Videos, Books
 
