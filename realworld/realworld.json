@@ -958,6 +958,17 @@
     "description": "VisioTheca is a free Windows photo organizer built with JavaFX. Collectors can record a date range for photos with an unknown exact date, group related photos into series, and search their collections by date or tag.",
     "createdOn": "2026-11-25",
     "modifiedOn": "2026-11-25"
+  },
+  {
+    "id": "editora",
+    "name": "Editora",
+    "tags": "editor, ide, code, keyboard, lsp, debugger, open source, cross-platform",
+    "url": "https://editora-project.dev",
+    "summary": "A keyboard-driven, open-source programmer's editor with language servers, a debugger and a spatial code map",
+    "domain": "Developer Tools",
+    "description": "Editora is an open-source, cross-platform programmer's editor built with JDK 25, JavaFX 27 and RichTextFX. Every action is a command, reachable from a fuzzy palette or one of five keymaps, and it adds language servers, step debugging over DAP, Git tooling, previews and a Project Map that shows the code as columns and cards.",
+    "createdOn": "2026-12-01",
+    "modifiedOn": "2026-12-01"
   }
 
 ]
