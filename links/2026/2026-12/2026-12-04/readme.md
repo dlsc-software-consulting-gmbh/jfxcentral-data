@@ -2,7 +2,9 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Core
 
-* 
+* From the mailing list:
+  * [OpenJFX 25u: GStreamer updated to 1.28.8 (8395994) integrated](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31200.html): The media stack in the JavaFX 25 update release now ships GStreamer 1.28.8.
+  * [OpenJFX 21u: fix for JVM crash when copying with a focused WebView that has no selection (8391779) integrated](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31220.html): The backport to the JavaFX 21 update release fixes a crash triggered by the copy key event on a focused WebView without a selection.
 
 ## SceneBuilder
 
