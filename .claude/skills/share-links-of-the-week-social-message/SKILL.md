@@ -56,3 +56,6 @@ Provide this as a copy-ready text for each platform, and make sure to include th
 | John Hendrikx | - | - |
 | Mohd Dilshad Khan | - | - |
 | Adam Bien | adambien.blog | - |
+| incredible-ishu | - | - |
+| Adrian De Leon | - | - |
+| Michael Gasche | - | - |
