@@ -1,3 +1,5 @@
+![jfxcentral-data banner](banner.png)
+
 # JFX-Central Data Repository
 
 To add data to this repository, please follow these steps:
