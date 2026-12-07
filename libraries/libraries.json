@@ -2563,5 +2563,28 @@
     "personIds": [
       "l.bande-gonzalez"
     ]
+  },
+  {
+    "id": "fxpilot",
+    "name": "FxPilot",
+    "summary": "Lets AI agents inspect, drive and test a running JavaFX application through MCP.",
+    "description": "FxPilot starts a loopback endpoint inside a JavaFX app, either as a Java agent without code changes or through a Maven dependency. Its MCP server lets agents such as Copilot, Junie, Cursor, Codex and Claude read the scene graph, click, type, select table rows, answer dialogs, take screenshots and record sessions for replay in CI.",
+    "tags": "testing, automation, ai, mcp, java agent",
+    "documentation": "https://github.com/dbuedenbender/fxpilot#readme",
+    "license": "APACHE2",
+    "homepage": "https://github.com/dbuedenbender/fxpilot",
+    "repository": "https://github.com/dbuedenbender/fxpilot",
+    "issueTracker": "https://github.com/dbuedenbender/fxpilot/issues",
+    "discussionBoard": "https://github.com/dbuedenbender/fxpilot/discussions",
+    "githubAccount": "dbuedenbender",
+    "githubProject": "fxpilot",
+    "javadocs": "https://dbuedenbender.github.io/fxpilot/",
+    "createdOn": "2026-12-07",
+    "modifiedOn": "2026-12-07",
+    "groupId": "io.github.dbuedenbender",
+    "artifactId": "fxpilot",
+    "logoAvailable": "true",
+    "ensemble": "false",
+    "featuredImageName": "featured.png"
   }
 ]

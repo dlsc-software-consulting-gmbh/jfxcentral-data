@@ -1,0 +1,9 @@
+{
+  "images": [
+    {
+      "path": "featured.png",
+      "title": "Agent session",
+      "description": "An AI agent ships an order and reads the revenue chart of the FxPilot demo app through MCP tool calls"
+    }
+  ]
+}
