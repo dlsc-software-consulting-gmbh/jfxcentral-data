@@ -2,7 +2,10 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Core
 
-* 
+* From the mailing list:
+  * [[jfx25u] Integrated: 8378510: Provide media support for libavcodec version 62](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31289.html): The backport adding JavaFX Media support for FFmpeg's libavcodec 62 has been integrated into the OpenJFX 25 update line.
+  * [[jfx21u] Integrated: 8378510: Provide media support for libavcodec version 62](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31294.html): The same libavcodec 62 media support has been integrated into the OpenJFX 21 update line.
+  * [[jfx21u] Integrated: 8338701: Provide media support for libavcodec version 61](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31291.html): Media support for libavcodec 61 has been integrated into the OpenJFX 21 update line.
 
 ## SceneBuilder
 
@@ -18,7 +21,8 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Components, Libraries, Tools
 
-*
+* **xdsswar** shared [a JavaFX PDF viewer built with JuxPDF](https://www.reddit.com/r/JavaFX/comments/1yetwlu/javafx_pdf_viewer_using_juxpdf/) on Reddit. The source code is available in the [jux-pdf-viewer repository on GitHub](https://github.com/xdsswar/jux-pdf-viewer). Seems "yet another PDF viewer for JavaFX" is a returning topic here ;-)
+* **lazystone** shared [a CSS layout manager for JavaFX and Swing](https://www.reddit.com/r/foojay/comments/1yed7dg/css_layout_manager_for_javafx_and_swingand/) on Reddit: Hopje is a Java port of the Taffy layout engine, so components can be laid out with standard CSS. It is covered by the same tests as the original, and the author states that AI was used quite a lot in the port. The source code is available on [GitLab](https://gitlab.com/fx-labs/hopje), and release 0.16.1.0 is available on Maven Central.
 
 ## Podcasts, Videos, Books
 
