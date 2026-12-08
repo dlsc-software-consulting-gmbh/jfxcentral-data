@@ -9,7 +9,7 @@ test code.
 
 Inside the app, an endpoint listens on `127.0.0.1`. Start it with a VM option and no code change:
 
-```text
+```bash
 java -javaagent:fxpilot.jar=port=8765 -jar YourApp.jar
 ```
 
@@ -30,7 +30,7 @@ It offers tools such as `fx_get_view`, `fx_click`, `fx_set_text`, `fx_table`, `f
 
 With [JBang](https://www.jbang.dev) installed, this starts the "Order Desk" demo app with the endpoint:
 
-```text
+```bash
 jbang fxpilot-demo@dbuedenbender/fxpilot
 ```
 
