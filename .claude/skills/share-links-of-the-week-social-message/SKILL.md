@@ -1,3 +1,8 @@
+---
+name: share-links-of-the-week-social-message
+description: "Prepare copy-ready Bluesky and Mastodon posts announcing the latest JavaFX Links of the Week, with mentions of the featured authors. Use when asked to share, announce or promote the weekly links (LOTW) on social media."
+---
+
 # Sharing Links of the Week (LOTW) on Social Media
 
 ## Task
