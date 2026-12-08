@@ -15,6 +15,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 * [**Pedro Duque Vieira** shared a video demo on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533574047134060544/) of the latest developments in Komet (IKE – Integrated Knowledge Exchange), a Java and JavaFX application developed as part of the U.S. FDA's SHIELD initiative. Generative AI is integrated into its workflows: users can generate structured content using natural language, review AI-generated content and proposed changes before publishing, and keep refining the data with the AI assistant. "_One of the most interesting challenges from a software engineering and UX perspective is integrating AI into complex workflows while keeping the user in control._"
 * **Helal Anwar** shared [an update on Graded Attendance](https://www.linkedin.com/posts/helal-anwar-94571016b_java-javafx-springboot-ugcPost-7535971867233525760-6V6c/) on LinkedIn: after two years of development ([GitHub](https://github.com/24F3004969/GradedAttendance)), this JavaFX education management application is used at the author's coaching centre to manage about 100 students. A Spring Boot backend is now being built to make it more scalable, connected, and accessible across multiple devices.
+* **Clemens Lanthaler** released version 2.2.0 of [PhotoSlide](https://github.com/lanthale/PhotoSlide), with a reworked search index, face recognition with OpenCV and ONNX Runtime, in-place reading of Apple Photos, Windows Photos, and Linux photo store libraries, Quick Develop, German as an additional UI language, and lower memory usage. Clemens also updated the LibRawFX and LibHeifFX libraries, see "Components, Libraries, Tools" below.
 
 ## Games
 
@@ -24,6 +25,9 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 * **xdsswar** shared [a JavaFX PDF viewer built with JuxPDF](https://www.reddit.com/r/JavaFX/comments/1yetwlu/javafx_pdf_viewer_using_juxpdf/) on Reddit. The source code is available in the [jux-pdf-viewer repository on GitHub](https://github.com/xdsswar/jux-pdf-viewer). Seems "yet another PDF viewer for JavaFX" is a returning topic here ;-)
 * **lazystone** shared [a CSS layout manager for JavaFX and Swing](https://www.reddit.com/r/foojay/comments/1yed7dg/css_layout_manager_for_javafx_and_swingand/) on Reddit: Hopje is a Java port of the Taffy layout engine, so components can be laid out with standard CSS. It is covered by the same tests as the original, and the author states that AI was used quite a lot in the port. The source code is available on [GitLab](https://gitlab.com/fx-labs/hopje), and release 0.16.1.0 is available on Maven Central.
+* **Clemens Lanthaler** shared updates on two libraries:
+  * [LibRawFX](https://github.com/lanthale/LibRawFX): updated to LibRaw 0.22.3, with direct extraction of embedded previews from RAW files for much faster browsing of large folders, a new 16-bit development interface, a ProPhoto color mode, and several speed and settings fixes.
+  * [LibHeifFX](https://github.com/lanthale/LibHeifFX): version 1.5.0 updates to libheif 1.23.7 and supports 16-bit/HDR images, image sequences, and auxiliary images. It now ships platform-specific JARs, and `--enable-preview` is no longer needed as FFM is final since JDK 22.
 
 ## Podcasts, Videos, Books
 
