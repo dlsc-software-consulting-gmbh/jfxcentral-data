@@ -48,4 +48,6 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## JFX Central
 
-* 
+* New content on JFX Central:
+  * Libraries: [FxPilot](https://www.jfx-central.com/libraries/fxpilot): Lets AI agents inspect, drive and test a running JavaFX application
+    through MCP.
