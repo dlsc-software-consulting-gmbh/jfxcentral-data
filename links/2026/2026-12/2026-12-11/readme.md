@@ -6,6 +6,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
   * [[jfx25u] Integrated: 8378510: Provide media support for libavcodec version 62](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31289.html): The backport adding JavaFX Media support for FFmpeg's libavcodec 62 has been integrated into the OpenJFX 25 update line.
   * [[jfx21u] Integrated: 8378510: Provide media support for libavcodec version 62](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31294.html): The same libavcodec 62 media support has been integrated into the OpenJFX 21 update line.
   * [[jfx21u] Integrated: 8338701: Provide media support for libavcodec version 61](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31291.html): Media support for libavcodec 61 has been integrated into the OpenJFX 21 update line.
+  * [WebView crash fix backported to JavaFX 25u: "8364680: HelloWebView demo crashes when msn webpage is scrolled"](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31307.html): The fix was integrated into the jfx25u update release branch. It was also integrated into jfx21u ([message](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31308.html)).
 
 ## SceneBuilder
 
