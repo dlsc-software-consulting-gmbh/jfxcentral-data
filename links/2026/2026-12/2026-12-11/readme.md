@@ -31,6 +31,8 @@ Did we miss anything? Is there anything you want to have included in one of the 
   * [LibRawFX](https://github.com/lanthale/LibRawFX): updated to LibRaw 0.22.3, with direct extraction of embedded previews from RAW files for much faster browsing of large folders, a new 16-bit development interface, a ProPhoto color mode, and several speed and settings fixes.
   * [LibHeifFX](https://github.com/lanthale/LibHeifFX): version 1.5.0 updates to libheif 1.23.7 and supports 16-bit/HDR images, image sequences, and auxiliary images. It now ships platform-specific JARs, and `--enable-preview` is no longer needed as FFM is final since JDK 22.
 
+* **ThreeSixty404**, the author of MaterialFX, shared [LibreFX, a distribution of OpenJFX 27](https://www.reddit.com/r/JavaFX/comments/1ygnz6w/there_is_a_new_javafx_in_town/) on Reddit, with changes OpenJFX does not have (yet). Version 27.3 is on Maven Central. Text now looks like native GTK 4 and DirectWrite text, with shaping, kerning, and variable fonts. On Linux it runs natively on Wayland through the GTK 4 glass from Thiago Sayão's jfx-wayland, and `StageStyle.EXTENDED` windows get rounded corners and a shadow. Module names and packages are the same as OpenJFX, only the Maven group changes. Feedback from macOS users is welcome.
+
 ## Podcasts, Videos, Books
 
 *
