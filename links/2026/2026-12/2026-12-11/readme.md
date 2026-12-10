@@ -43,7 +43,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Tutorials
 
-*
+* **Adrian De Leon** published [Making the Build Enforce the Rules When an AI Writes Most of Your Java](https://foojay.io/today/build-enforced-rules-for-ai-written-java/) on Foojay: how Editora, an open-source JavaFX editor largely written with Claude Code, turns its key rules into build checks, including NullAway null-checking, architecture tests, and performance budgets.
 
 ## Miscellaneous
 
