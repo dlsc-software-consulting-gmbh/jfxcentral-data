@@ -43,6 +43,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Tutorials
 
+* **Sombriks** published [STate-Oriented REactivity with JavaFX Samples](https://sombriks.com.br/blog/0104-state-oriented-reactivity-with-javafx/): a reactivity technique called "STORE", demonstrated with a button counter, a login form backed by property-based models, and a debounced remote data service, including TestFX examples.
 * **Adrian De Leon** published [Making the Build Enforce the Rules When an AI Writes Most of Your Java](https://foojay.io/today/build-enforced-rules-for-ai-written-java/) on Foojay: how Editora, an open-source JavaFX editor largely written with Claude Code, turns its key rules into build checks, including NullAway null-checking, architecture tests, and performance budgets.
 
 ## Miscellaneous
