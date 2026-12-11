@@ -55,7 +55,7 @@ Provide this as a copy-ready text for each platform, and make sure to include th
 | Andres Almiray | @andresalmiray.com | @aalmiray@mastodon.social |
 | Igor Azarny | - | - |
 | Libán Bande González | - | - |
-| Sombriks | - | - |
+| Sombriks | - | @sombriks@mastodon.world |
 | Mike (Klunk) | - | - |
 | afparks | afparks.bsky.social | - |
 | John Hendrikx | - | - |
@@ -64,3 +64,9 @@ Provide this as a copy-ready text for each platform, and make sure to include th
 | incredible-ishu | - | - |
 | Adrian De Leon | - | - |
 | Michael Gasche | - | - |
+| Pedro Duque Vieira | - | - |
+| Helal Anwar | - | - |
+| Clemens Lanthaler | lanthale.bsky.social | @lanthale@mastodon.social |
+| xdsswar | xdsswar.bsky.social | - |
+| lazystone | - | - |
+| ThreeSixty404 | - | - |
