@@ -48,7 +48,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Miscellaneous
 
-*
+* **Dirk Lemmermann** shared [the Maven Central "Insights" numbers](https://bsky.app/profile/dlemmermann.bsky.social/post/3n45wo7io4s2d) for everything published open source via `com.dlsc` on Bluesky: "_Are these numbers good? I got no sense of the numbers popular frameworks have._"
 
 ## JFX Central
 
