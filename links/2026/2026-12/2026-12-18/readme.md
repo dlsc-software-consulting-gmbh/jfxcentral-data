@@ -2,7 +2,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Core
 
-* 
+* [Integrated: 8396922: RichTextArea caret blink Timeline is never stopped](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31362.html): Fix merged into OpenJFX for a `RichTextArea` caret blink `Timeline` that was never stopped, which caused continuous pulses and a memory leak.
 
 ## SceneBuilder
 
