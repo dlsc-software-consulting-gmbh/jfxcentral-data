@@ -2,7 +2,9 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Core
 
-* [Integrated: 8396922: RichTextArea caret blink Timeline is never stopped](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31362.html): Fix merged into OpenJFX for a `RichTextArea` caret blink `Timeline` that was never stopped, which caused continuous pulses and a memory leak.
+* From the mailing list:
+  * [Integrated: 8396922: RichTextArea caret blink Timeline is never stopped](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31362.html): Fix merged into OpenJFX for a `RichTextArea` caret blink `Timeline` that was never stopped, which caused continuous pulses and a memory leak.
+  * [Integrated: 8387727: Hover state is not cleared when cursor moves onto window buttons of extended stage](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31375.html): Fix merged into OpenJFX so the hover state is now cleared when the cursor moves onto the window buttons of an extended stage.
 
 ## SceneBuilder
 
@@ -20,6 +22,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Components, Libraries, Tools
 
+* **Dirk Lemmermann** published [AnimatorFX](https://dlsc-software-consulting-gmbh.github.io/AnimatorFX/): a free, open source (Apache 2.0) motion design tool for JavaFX, with a visual editor to create animations and a lightweight `AnimationView` player to run them in your own application. It also imports and exports Lottie files, powered by [Lottie4J](https://lottie4j.com/).
 * **ToeOk0815** shared on Reddit [OpenCascade / JavaFX Binding](https://github.com/skfcz/occjfx): an FMM-based binding between OpenCascade and Java, which also contains a viewer solution for JavaFX. Discussed in [this Reddit post](https://www.reddit.com/r/JavaFX/comments/1yj1oue/opencascade_javafx_binding/).
 
 ## Podcasts, Videos, Books
