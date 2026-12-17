@@ -1196,7 +1196,7 @@
   {
     "name": "SCell Integration for Optimized Justice Document Handling in Germany",
     "tags": "javafx, spreadsheet, office, integration, embedded",
-    "type": "component",
+    "type": "Component",
     "platform": "desktop",
     "description": "Unveil SCell's integration in bk.text for the German justice system, enhancing document creation, editing, and storage. Enjoy seamless background operations, a compact editing window, quick XLSX file access, and a standalone version for comprehensive editing, making bk.text more robust and user-friendly.",
     "id": "Df0Jo0sq_lQ",
@@ -1792,6 +1792,82 @@
     "publishedOn": "2026-02-19",
     "personIds": [
       "f.delporte"
+    ]
+  },
+  {
+    "name": "MelodyMatrix First Release LIVE",
+    "tags": "javafx, jdeploy",
+    "type": "Interview",
+    "platform": "Desktop",
+    "domain": "Music",
+    "description": "MelodyMatrix is a desktop app to look at music. In this video, the first release is published using jDeploy, GitHub Actions and Auto-Update with the help of Steve Hannah, the creator of jDeploy.",
+    "id": "_-IL7uHalIU",
+    "minutes": "63",
+    "createdOn": "2026-04-16",
+    "modifiedOn": "2026-04-16",
+    "publishedOn": "2026-04-16",
+    "personIds": [
+      "f.delporte",
+      "s.hannah"
+    ],
+    "toolIds": [
+      "jdeploy"
+    ],
+    "realworldIds": [
+      "melodymatrix"
+    ],
+    "libraryIds": [
+      "atlantafx",
+      "bentofx",
+      "lottie4j"
+    ]
+  },
+  {
+    "name": "JavaFX In Action with David Gutierrez about JMathAnim",
+    "tags": "JFXInAction, javafx, tools",
+    "type": "JFX In Action",
+    "platform": "Desktop",
+    "domain": "Education",
+    "description": "JMathAnim is a Java library and UI built on JavaFX that lets you create animated mathematical visualizations. The goal is simple: make it easy to build videos that explain mathematical concepts through animation. It’s inspired by the kind of content you see on YouTube channels like 3Blue1Brown.",
+    "id": "pb54youm6AM",
+    "minutes" : "17",
+    "createdOn": "2026-06-25",
+    "modifiedOn": "2026-06-25",
+    "publishedOn": "2026-06-25",
+    "personIds": [
+      "f.delporte"
+    ]
+  },
+  {
+    "name": "The Ultimate Desktop Client Stack: Building High-Performance Apps with Spring Boot & JavaFX",
+    "tags": "javafx, spring, spring boot, graalvm, native image, fxml, desktop",
+    "type": "Tutorial",
+    "platform": "Desktop",
+    "domain": "",
+    "description": "Josh Long builds a JavaFX desktop application on top of Spring Boot: starting both runtimes in the right order, publishing a StageInitializedEvent so Spring components can pick up the JavaFX stage, loading FXML and CSS through Spring's resource abstraction, reading the window title from the Spring environment, and finally compiling the whole thing to a GraalVM native image.",
+    "id": "Od2NDwHED58",
+    "minutes": "14",
+    "createdOn": "2026-09-11",
+    "modifiedOn": "2026-09-11",
+    "publishedOn": "2026-09-01",
+    "personIds": [
+      "j.long"
+    ]
+  },
+  {
+    "name": "Build Secure Desktop Apps with JavaFX, Spring Boot & PKCE OAuth 2.0",
+    "tags": "javafx, spring, spring boot, spring security, oauth2, pkce, graalvm, desktop",
+    "type": "Tutorial",
+    "platform": "Desktop",
+    "domain": "",
+    "description": "Follow-up to the first video: Josh Long adds authentication to the Spring Boot and JavaFX desktop application. Because a desktop client cannot keep a client secret, the app uses OAuth 2.0 with PKCE, opens the user's system browser, catches the callback on a small embedded web server, and then calls a protected resource server with the resulting token. Ends with a GraalVM native image of the secured app.",
+    "id": "gB7FIbxMEos",
+    "minutes": "39",
+    "createdOn": "2026-09-11",
+    "modifiedOn": "2026-09-11",
+    "publishedOn": "2026-09-03",
+    "personIds": [
+      "j.long"
     ]
   }
 ]
