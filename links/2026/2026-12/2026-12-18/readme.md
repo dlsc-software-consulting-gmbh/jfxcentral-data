@@ -5,6 +5,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 * From the mailing list:
   * [Integrated: 8396922: RichTextArea caret blink Timeline is never stopped](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31362.html): Fix merged into OpenJFX for a `RichTextArea` caret blink `Timeline` that was never stopped, which caused continuous pulses and a memory leak.
   * [Integrated: 8387727: Hover state is not cleared when cursor moves onto window buttons of extended stage](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31375.html): Fix merged into OpenJFX so the hover state is now cleared when the cursor moves onto the window buttons of an extended stage.
+  * [Integrated: 8397225: Pulse logger throws NPE and breaks applications](https://www.mail-archive.com/openjfx-dev@openjdk.org/msg31387.html): The fix for the Pulse logger throwing a NullPointerException that could break applications has been integrated into OpenJFX.
 
 ## SceneBuilder
 
