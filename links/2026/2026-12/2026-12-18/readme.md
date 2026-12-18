@@ -1,5 +1,7 @@
 Did we miss anything? Is there anything you want to have included in one of the next overviews? Let us know via links@jfx-central.com.
 
+This is the last JavaFX Links Of The Week overview of 2026. Thank you to everyone who built, shared and wrote about JavaFX this year, and to all of you who sent in links. We're looking forward to many more amazing JavaFX projects in 2027!
+
 ## Core
 
 * From the mailing list:
