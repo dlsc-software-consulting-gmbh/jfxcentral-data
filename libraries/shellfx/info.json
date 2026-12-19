@@ -12,26 +12,41 @@
     },
     {
       "path": "3.png",
-      "title": "Pages",
+      "title": "Windows 1",
       "description": ""
     },
     {
       "path": "4.png",
-      "title": "Dialogs",
+      "title": "Windows 2",
       "description": ""
     },
     {
       "path": "5.png",
-      "title": "DevTools Components",
+      "title": "Pages",
       "description": ""
     },
     {
       "path": "6.png",
-      "title": "DevTools Nodes",
+      "title": "FileChooser and Bookmarks Dialogs",
       "description": ""
     },
     {
       "path": "7.png",
+      "title": "Other Dialogs",
+      "description": ""
+    },
+    {
+      "path": "8.png",
+      "title": "DevTools Components",
+      "description": ""
+    },
+    {
+      "path": "9.png",
+      "title": "DevTools Nodes",
+      "description": ""
+    },
+    {
+      "path": "10.png",
       "title": "DevTools Events",
       "description": ""
     }
