@@ -371,31 +371,6 @@
     ]
   },
   {
-    "id": "logorrr",
-    "name": "LogoRRR",
-    "tags": "log, logs, log files, log viewer, log analysis, log analyzer, log file analysis, visual log viewer, visualization, text analysis, troubleshooting, monitoring, real-time monitoring, filtering, search, desktop, macos, windows, linux, javafx",
-    "summary": "Visual desktop log viewer and analyzer for large local log files.",
-    "description": "_LogoRRR_ is a JavaFX desktop log viewer and analyzer for macOS, Windows, and Linux. It keeps log data local while helping developers and operations teams open large log files, ZIP archives, and directories; visualize dense logs as color-coded blocks; search and filter entries interactively; follow live updates; and spot errors, recurring patterns, and time-based clusters faster.",
-    "homepage": "https://www.logorrr.app/",
-    "downloadType": "APPLICATION",
-    "createdOn": "2021-12-17",
-    "modifiedOn": "2026-07-03",
-    "files": [
-      {
-        "name": "Windows Installer (EXE)",
-        "url": "https://www.logorrr.app/downloads/26.2.0/LogoRRR-26.2.0-installer.exe",
-        "fileName": "",
-        "package": "EXE"
-      },
-      {
-        "name": "Linux ARM64 (DEB)",
-        "url": "https://www.logorrr.app/downloads/26.2.0/logorrr_26.2.0_arm64.deb",
-        "fileName": "",
-        "package": "DEB"
-      }
-    ]
-  },
-  {
     "id": "atlantafx",
     "name": "AtlantaFX",
     "tags": "theme, css, custom controls, material design",
