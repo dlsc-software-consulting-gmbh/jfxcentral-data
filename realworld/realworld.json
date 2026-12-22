@@ -969,6 +969,19 @@
     "description": "Editora is an open-source, cross-platform programmer's editor built with JDK 25, JavaFX 27 and RichTextFX. Every action is a command, reachable from a fuzzy palette or one of five keymaps, and it adds language servers, step debugging over DAP, Git tooling, previews and a Project Map that shows the code as columns and cards.",
     "createdOn": "2026-12-01",
     "modifiedOn": "2026-12-01"
+  },
+  {
+    "id": "dbschema",
+    "name": "DbSchema",
+    "company": "Wise Coders GmbH",
+    "url": "https://dbschema.com",
+    "domain": "Developer Tools",
+    "tags": "database, er diagram, schema design, data modeling, sql, documentation",
+    "summary": "A desktop tool for designing databases with interactive ER diagrams",
+    "description": "DbSchema is a JavaFX desktop application for designing and documenting databases. It turns an existing database into ER diagrams or starts a new design from scratch, compares the model with a live database, and shows the generated SQL before it runs. It connects to 100+ SQL and NoSQL databases and runs on Windows, macOS and Linux.",
+    "createdOn": "2026-12-22",
+    "modifiedOn": "2026-12-22",
+    "location": "Germany"
   }
 
 ]
