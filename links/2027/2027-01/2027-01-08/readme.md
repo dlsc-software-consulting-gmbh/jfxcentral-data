@@ -10,7 +10,7 @@ Did we miss anything? Is there anything you want to have included in one of the 
 
 ## Applications
 
-* 
+* [**Frank Delporte** wrote about understanding music with MelodyMatrix](https://webtechie.be/post/understanding-music-with-melodymatrix-seeing-how-chords-are-related/): the article looks at how chords are related and the open-source Kotlin definitions behind the views that show those relations. 
 
 ## Games
 
