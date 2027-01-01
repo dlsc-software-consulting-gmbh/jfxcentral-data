@@ -2586,5 +2586,27 @@
     "logoAvailable": "true",
     "ensemble": "false",
     "featuredImageName": "featured.png"
+  },
+  {
+    "id": "i18n-fx",
+    "name": "i18n-fx",
+    "summary": "JavaFX controls, stages and menu items that update their text, graphics, tooltips and styles when the application locale changes.",
+    "description": "i18n-fx extends the standard JavaFX controls with Resourceful versions that read their localized properties from resource bundles, which can be JSON, XML, Java classes or properties files. Each LocalizableStage is the locale source for the components it owns: calling setBundleLocale() updates every attached component on the JavaFX Application Thread, with no scene reload. It works with FXML and SwingNode, on the class path and the module path, and is built on the i18n-core framework.",
+    "tags": "i18n, internationalization, localization, locale, resource bundle, fxml",
+    "documentation": "https://javai18n.dev/libraries/fx/",
+    "license": "APACHE2",
+    "homepage": "https://javai18n.dev/libraries/fx/",
+    "repository": "https://github.com/clydegerber/i18n-fx",
+    "issueTracker": "https://github.com/clydegerber/i18n-fx/issues",
+    "githubAccount": "clydegerber",
+    "githubProject": "i18n-fx",
+    "javadocs": "https://javai18n.dev/docs/fx/",
+    "createdOn": "2027-01-01",
+    "modifiedOn": "2027-01-01",
+    "groupId": "dev.javai18n",
+    "artifactId": "i18n-fx",
+    "logoAvailable": "false",
+    "ensemble": "false",
+    "featuredImageName": "featured.png"
   }
 ]

@@ -1,0 +1,14 @@
+{
+  "images": [
+    {
+      "path": "featured.png",
+      "title": "File explorer demo in French",
+      "description": "The demo's menus, toolbar, table headers, dates, file sizes and status bar, all read from resource bundles for the French locale"
+    },
+    {
+      "path": "widgets.png",
+      "title": "Localized controls",
+      "description": "Labels, prompt texts, a slider, a list of day names and pagination in the demo's Widgets tab, in French"
+    }
+  ]
+}
